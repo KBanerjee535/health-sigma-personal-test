@@ -1,0 +1,30 @@
+node_modules
+
+#Wordpress
+/*.html
+/*.php
+/*.txt
+.htaccess
+wp-admin/
+wp-includes
+*.log
+*.sql
+
+/wp-content/uploads/wc-logs
+
+# ignore everything in the "wp-content" directory, except:
+wp-content/*/*
+
+## Include uploads
+# !wp-content/uploads/*
+
+# Include theme
+!wp-content/themes/Divi
+!wp-content/themes/Divi-Child
+
+# Include plugins
+#!wp-content/plugins/wp_twig_lazy_blocks
+
+## Wocoomerce
+wp-content/uploads
+wp-content/temp-write-test-61b52c61e58243-30199946
